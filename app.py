@@ -809,10 +809,7 @@ with chat_tab:
             if role not in ("user", "assistant"):
                 continue
 
-            with st.chat_message(
-                role,
-                avatar="👤" if role == "user" else "✦"
-            ):
+            with st.chat_message(role):
                 st.markdown(item["message"])
 
         prompt = st.chat_input(
